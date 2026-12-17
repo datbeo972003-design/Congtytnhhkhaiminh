@@ -5,7 +5,9 @@ const cors = require('cors');
 
 const app = express();
 app.use(cors());
-
+app.get('/', (req, res) => {
+  res.send('<h1>Hệ thống Theo dõi Xe Khải Minh</h1>');
+});
 const server = http.createServer(app);
 const io = new Server(server, {
   cors: {
